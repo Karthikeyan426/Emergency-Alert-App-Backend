@@ -25,7 +25,7 @@ final Map<String, String> _corsh = {
 void main() async {
   try {
     var db = await Db.create(
-        "mongodb+srv://karthk2642005:k1234@cluster0.xs2kf.mongodb.net/test?retryWrites=true&w=majority&appName=Cluster0");
+       dbUrl);
     await db.open();
 
     var collection = db.collection('users');
